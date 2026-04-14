@@ -1,26 +1,15 @@
 <div align="center" width="50">
-<h1> Hello Coders 👋 I'm Roueaa Al-Saadi </h1>
+<h1> Hello Coders 👋 I'm Roya Al-Saadi </h1>
 
-<!-- Girl Coding GIF -->
-<img src="https://i.imgur.com/A6bWGFl.gif" width="40%"/><br> 
-<img src="https://user-images.githubusercontent.com/53329034/123502306-0fcdfc80-d669-11eb-87e4-d24cccfbbd00.gif" width="40%"/><br> 
+
+<img src="https://user-images.githubusercontent.com/63107268/235033377-31b23c1d-04b6-42bf-865a-6b6bda4f77ae.gif" width="40%"/><br> 
+
 <details>
 <p><strong> <summary>  Busy coding & vibing to 🎧   </summary> </strong></p>
 
 [![Spotify](https://spotify-readme.sp-xd.vercel.app/api/spotify)](https://open.spotify.com/) 
 
 </details>
-
-<!-- Social Media -->
-<a href="https://www.facebook.com/share/1FqjWshrEQ/">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/royalia._962?igsh=c3EwMHFvd3B3eGhr">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white"/>
-</a>
-
-<br><br>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Roueaa&style=flat&color=orange)
 
@@ -34,6 +23,22 @@
 💻 Passionate about building and learning new technologies  
 🌱 Currently learning and improving my programming skills  
 ⚡ Love problem solving and exploring coding world  
+
+---
+
+## 📫 Contact with me
+
+<div align="center">
+
+<a href="https://www.facebook.com/share/1FqjWshrEQ/">
+  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/royalia._962?igsh=c3EwMHFvd3B3eGhr">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
@@ -60,18 +65,3 @@ public:
         cout << "Hello Coders! I'm Roueaa Al-Saadi 🚀" << endl;
     }
 };
-
-<!--
-**Roya-Alsaadi/Roya-Alsaadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
